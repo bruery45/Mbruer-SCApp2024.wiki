@@ -7,7 +7,7 @@
     * <details style="margin-left: 20px;">
     <summary>[Client](./Meeting-Minutes%3AClient)</summary>
     
-    * [2025 03 27](./Meeting-Minutes%3AClient%3A2025-03-27)
+    [2025 03 27](./Meeting-Minutes%3AClient%3A2025-03-27)
   </details>
 
 
