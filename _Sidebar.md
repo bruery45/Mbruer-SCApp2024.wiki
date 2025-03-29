@@ -1,4 +1,6 @@
-#Welcome   * [Home](./Home)
+# Welcome 
+ --- 
+  * [Home](./Home)
   * [Development Guidelines](./Development-Guidelines)
     * [Branch and Commit Naming Conventions](./Development-Guidelines%3ABranch-and-Commit-Naming-Conventions)
     * [Coding Standards](./Development-Guidelines%3ACoding-Standards)
