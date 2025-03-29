@@ -1,16 +1,40 @@
-<details>
-  <summary>Click me</summary>
-  
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
+# [Home](Home)
+- [Stakeholders](Stakeholders)
+- [Project Overview](Project-Overview)
+  - [Goal](Goal)
+- [Team Members and Roles](Team-Members-and-Roles)
 
-  ### Some Javascript
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
-</details>
+# [Development Guidelines](Development-Guidelines)
+- [Coding Standards](Coding-Standards)
+- [Branch and Commit Naming Conventions](Branch-and-Commit-Naming-Conventions)
+- [Workflow Pipeline](Workflow-Pipeline)
+
+# [Meeting Minutes](Meeting-Minutes)
+- [Client Meetings](Meeting-Minutes/Client-Meetings)
+  - [2025-03-19](Meeting-Minutes/Client-Meetings/2025-03-19)
+  - [2025-03-27](Meeting-Minutes/Client-Meetings/2025-03-27)
+  - [25_03_2025_meeting](Meeting-Minutes/Client-Meetings/25_03_2025_meeting)
+- [Internal](Meeting-Minutes/Internal)
+  - [Supervisor Meetings](Meeting-Minutes/Internal/Supervisor-Meetings)
+    - [2025-03-20](Meeting-Minutes/Internal/Supervisor-Meetings/2025-03-20)
+    - [2025-03-27](Meeting-Minutes/Internal/Supervisor-Meetings/2025-03-27)
+  - [Team Meetings](Meeting-Minutes/Internal/Team-Meetings)
+    - [2025-03-20](Meeting-Minutes/Internal/Team-Meetings/2025-03-20)
+    - [2025-03-27](Meeting-Minutes/Internal/Team-Meetings/2025-03-27)
+  - [Minutes Template](Meeting-Minutes/Internal/minutes_template)
+- [Sprint Ceremonies](Meeting-Minutes/Ceremonies)
+  - [placeholder](Meeting-Minutes/Ceremonies/placeholder)
+
+# [Weekly Reports](Weekly-Reports)
+- [Semester1](Weekly-Reports/Semester1)
+  - [Week3](Weekly-Reports/Semester1/Week3)
+  - [Week4](Weekly-Reports/Semester1/Week4)
+  - [template](Weekly-Reports/Semester1/template)
+
+# [Personas](Personas)
+# [Role Descriptions](Role-Descriptions)
+# [System Architecture](System-Architecture)
+# [Team Communication](Team-Communication)
+# [Team Decisions](Team-Decisions)
+# [Testing and QA](Testing-and-QA)
+# [User Stories](User-Stories)
