@@ -1,7 +1,7 @@
 # [Home](Home)
 
 <details>
-  <summary>[Development Guidelines](Development-Guidelines)</summary>
+  <summary>Development Guidelines</summary>
 
 - [Coding Standards](Coding-Standards)
 - [Branch and Commit Naming Conventions](Branch-and-Commit-Naming-Conventions)
@@ -10,59 +10,89 @@
 </details>
 
 <details>
-  <summary>[Meeting Minutes](Meeting-Minutes)</summary>
+  <summary>Meeting Minutes</summary>
 
-- [Client Meetings](Meeting-Minutes/Client-Meetings)
-  - [2025-03-19](Meeting-Minutes/Client-Meetings/2025-03-19)
-  - [2025-03-27](Meeting-Minutes/Client-Meetings/2025-03-27)
-- [Internal](Meeting-Minutes/Internal)
-  - [Supervisor Meetings](Meeting-Minutes/Internal/Supervisor-Meetings)
-    - [2025-03-20](Meeting-Minutes/Internal/Supervisor-Meetings/2025-03-20)
-    - [2025-03-27](Meeting-Minutes/Internal/Supervisor-Meetings/2025-03-27)
-  - [Team Meetings](Meeting-Minutes/Internal/Team-Meetings)
-    - [2025-03-20](Meeting-Minutes/Internal/Team-Meetings/2025-03-20)
-    - [2025-03-27](Meeting-Minutes/Internal/Team-Meetings/2025-03-27)
-  - [minutes_template](Meeting-Minutes/Internal/minutes_template)
-- [Sprint Ceremonies](Meeting-Minutes/Ceremonies)
-  - [placeholder](Meeting-Minutes/Ceremonies/placeholder)
+**Client Meetings**  
+- [2025-03-19](Meeting-Minutes/Client-Meetings/2025-03-19)
+- [2025-03-27](Meeting-Minutes/Client-Meetings/2025-03-27)
 
-</details>
+**Internal**  
+&nbsp;&nbsp;**Supervisor Meetings**  
+&nbsp;&nbsp;- [2025-03-20](Meeting-Minutes/Internal/Supervisor-Meetings/2025-03-20)  
+&nbsp;&nbsp;- [2025-03-27](Meeting-Minutes/Internal/Supervisor-Meetings/2025-03-27)
 
-<details>
-  <summary>[Weekly Reports](Weekly-Reports)</summary>
+&nbsp;&nbsp;**Team Meetings**  
+&nbsp;&nbsp;- [2025-03-20](Meeting-Minutes/Internal/Team-Meetings/2025-03-20)  
+&nbsp;&nbsp;- [2025-03-27](Meeting-Minutes/Internal/Team-Meetings/2025-03-27)
 
-- [Semester1](Weekly-Reports/Semester1)
-  - [Week3](Weekly-Reports/Semester1/Week3)
-  - [Week4](Weekly-Reports/Semester1/Week4)
-  - [template](Weekly-Reports/Semester1/template)
+&nbsp;&nbsp;- [minutes_template](Meeting-Minutes/Internal/minutes_template)
+
+**Sprint Ceremonies**  
+- [placeholder](Meeting-Minutes/Ceremonies/placeholder)
 
 </details>
 
 <details>
-  <summary>[Personas](Personas)</summary>
+  <summary>Weekly Reports</summary>
+
+**Semester1**  
+&nbsp;&nbsp;**Week3**  
+&nbsp;&nbsp;- [Alice_2025-04-03](Weekly-Reports/Semester1/Week3/Alice_2025-04-03)  
+&nbsp;&nbsp;- [Bob_2025-04-03](Weekly-Reports/Semester1/Week3/Bob_2025-04-03)
+
+&nbsp;&nbsp;**Week4**  
+&nbsp;&nbsp;- [Some_Report](Weekly-Reports/Semester1/Week4/Some_Report)
+
+&nbsp;&nbsp;- [template](Weekly-Reports/Semester1/template)
+
 </details>
 
 <details>
-  <summary>[Role Descriptions](Role-Descriptions)</summary>
+  <summary>Personas</summary>
+  
+<!-- Add final page links here if needed -->
+
 </details>
 
 <details>
-  <summary>[System Architecture](System-Architecture)</summary>
+  <summary>Role Descriptions</summary>
+
+<!-- Add final page links here if needed -->
+
 </details>
 
 <details>
-  <summary>[Team Communication](Team-Communication)</summary>
+  <summary>System Architecture</summary>
+
+<!-- Add final page links here if needed -->
+
 </details>
 
 <details>
-  <summary>[Team Decisions](Team-Decisions)</summary>
+  <summary>Team Communication</summary>
+
+<!-- Add final page links here if needed -->
+
 </details>
 
 <details>
-  <summary>[Testing and QA](Testing-and-QA)</summary>
+  <summary>Team Decisions</summary>
+
+<!-- Add final page links here if needed -->
+
 </details>
 
 <details>
-  <summary>[User Stories](User-Stories)</summary>
+  <summary>Testing and QA</summary>
+
+<!-- Add final page links here if needed -->
+
+</details>
+
+<details>
+  <summary>User Stories</summary>
+
+<!-- Add final page links here if needed -->
+
 </details>
 
